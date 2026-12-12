@@ -1,0 +1,5 @@
+com\example\day18\repository\StudentRepository.class
+com\example\day18\service\StudentService.class
+com\example\day18\Day18Application.class
+com\example\day18\entity\Student.class
+com\example\day18\controller\StudentController.class
