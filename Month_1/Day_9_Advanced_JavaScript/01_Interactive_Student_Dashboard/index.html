@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Management Dashboard</h1>
+
+        <form id="studentForm">
+            <input type="text" id="name" placeholder="Student Name" required>
+            <input type="email" id="email" placeholder="Email Address" required>
+            <input type="number" id="marks" placeholder="Marks (0-100)" min="0" max="100" required>
+            <button type="submit">Add Student</button>
+        </form>
+
+        <div class="controls">
+            <input type="text" id="searchInput" placeholder="Search student by name">
+
+            <select id="filterSelect">
+                <option value="all">All Students</option>
+                <option value="passed">Passed (40+)</option>
+                <option value="failed">Failed (Below 40)</option>
+            </select>
+        </div>
+
+        <h2>Student Records</h2>
+        <p id="studentCount"></p>
+
+        <div id="studentList"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
