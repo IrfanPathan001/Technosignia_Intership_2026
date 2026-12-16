@@ -37,12 +37,19 @@ public class StudentController {
     }
 
     // UPDATE
-    @PutMapping("/{id}")
-    public Student updateStudent(
-            @PathVariable Long id,
-            @RequestBody Student student) {
+    // UPDATE
+     @PutMapping("/{id}")
+      public Student updateStudent(
+        @PathVariable Long id,
+        @RequestBody Student student) {
 
-        return service.updateStudent(id, student);
+    System.out.println("UPDATE API CALLED");
+    System.out.println("Student ID: " + id);
+    System.out.println("New Name: " + student.getName());
+    System.out.println("New Email: " + student.getEmail());
+    System.out.println("New Course: " + student.getCourse());
+
+    return service.updateStudent(id, student);
     }
 
     // DELETE
