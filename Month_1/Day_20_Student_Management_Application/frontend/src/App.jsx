@@ -15,27 +15,21 @@ function App() {
   const [students, setStudents] = useState([]);
   const [editingStudent, setEditingStudent] = useState(null);
 
-  // 1. Fetch students from Spring Boot
-  useEffect(() => {
-    fetchStudents();
-  }, []);
+  const fetchStudents = async () => {
+  try {
+    const response = await fetch("http://localhost:8080/api/students");
 
-  async function fetchStudents() {
-    try {
-      const response = await fetch(API_URL);
-
-      if (!response.ok) {
-        throw new Error("Failed to fetch students");
-      }
-
-      const data = await response.json();
-      setStudents(data);
-
-    } catch (error) {
-      console.error("Error:", error);
-      alert("Unable to load students. Check backend.");
+    if (!response.ok) {
+      throw new Error("Failed to fetch students");
     }
+
+    const data = await response.json();
+    setStudents(data);
+
+  } catch (error) {
+    console.error("Error:", error);
   }
+ };
 
   // 2. Add student
   async function addStudent(newStudent) {

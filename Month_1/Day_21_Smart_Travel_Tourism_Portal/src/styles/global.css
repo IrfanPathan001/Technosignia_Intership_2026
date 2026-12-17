@@ -1,0 +1,63 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+}
+
+.header {
+  background: #123b55;
+  color: white;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header nav {
+  display: flex;
+  gap: 20px;
+}
+
+.header a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  min-height: 400px;
+  background: linear-gradient(120deg, #176b87, #64ccc5);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+  gap: 20px;
+}
+
+.hero button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 6px;
+  background: #ffb703;
+  cursor: pointer;
+}
+
+.popular {
+  padding: 50px 5%;
+  text-align: center;
+}
+
+.footer {
+  background: #123b55;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
