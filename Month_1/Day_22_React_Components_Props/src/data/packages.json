@@ -1,0 +1,65 @@
+
+[
+  {
+    "id": 1,
+    "name": "Vasota Fort",
+    "duration": "2 Days / 1 Night",
+    "price": 2000,
+    "features": [
+      "Vasota Fort Trekking",
+      "Sahyadri Mountain Views",
+      "Experienced Tour Guide"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Lohagad Fort Tour",
+    "duration": "1 Day",
+    "price": 1499,
+    "features": [
+      "Lohagad Fort Visit",
+      "Vinchu Kata Viewpoint",
+      "Local Guide"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Ganpatipule Beach Holiday",
+    "duration": "2 Days / 1 Night",
+    "price": 2999,
+    "features": [
+      "Ganpatipule Beach Visit",
+      "Ganpati Temple Darshan"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Mahabaleshwar Hill Station Tour",
+    "duration": "2 Days / 1 Night",
+    "price": 3499,
+    "features": [
+      "Venna Lake",
+      "Mapro Garden"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Matheran Nature Package",
+    "duration": "2 Days / 1 Night",
+    "price": 2999,
+    "features": [
+      "Matheran Hill Station",
+      "Echo Point"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Sinhagad Fort Trekking",
+    "duration": "1 Day",
+    "price": 1299,
+    "features": [
+      "Sinhagad Fort Visit",
+      "Mountain Views"
+    ]
+  }
+]

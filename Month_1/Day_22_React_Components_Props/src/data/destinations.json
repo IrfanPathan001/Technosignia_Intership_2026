@@ -1,0 +1,65 @@
+
+[
+  {
+    "id": 1,
+    "name": "Vasota fort",
+    "location": "Satara Maharashtra",
+    "description": "Explore the historic Vyaghragad fort, surrounded by the beautiful Sahyadri mountains",
+    "price":2000,
+    "image": "https://images.openai.com/static-rsc-4/iD0vCVD0zWGsVJxGgLOTyDW17yYd678ooAW9ZuVulgJlN_C7FtyEfKum7Efet8gSyjW1aU0TcIAHTH9vRqrcHFBtCpYNFFAhIe9d3CXOgww0u-GiAL72WKJvVNKz9MoSELkCG0wqUAy7FFuYuenT8rJCy2kOl0TZL5AIqYZSa40?purpose=inline"
+  },
+
+  
+{
+  "id": 2,
+  "name": "Lohagad Fort",
+  "location": "Lonavala, Pune, Maharashtra, India",
+  "description": "famous for its impressive stone architecture, beautiful Sahyadri mountain views and the iconic Vinchu Kata viewpoint",
+  "price": 0,
+  "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800"
+},
+
+{
+    "id": 3,
+    "name": "Ganpatipule",
+    "location": "Ratnagiri, Maharashtra",
+    "category": "Beach",
+    "description": "Relax at beautiful beaches and visit the famous Ganpatipule Ganpati temple.",
+    "price": 0,
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800"
+  },
+
+  {
+    "id": 4,
+    "name": "Mahabaleshwar",
+    "location": "Satara, Maharashtra",
+    "category": "Hill Station",
+    "description": "Enjoy beautiful valleys, strawberry farms, waterfalls and peaceful mountain viewpoints.",
+    "price": 0,
+    "image": "https://images.unsplash.com/photo-1500534623283-312aade485b7?w=800"
+  },
+
+  {
+    "id": 5,
+    "name": "Matheran",
+    "location": "Raigad, Maharashtra",
+    "category": "Hill Station",
+    "description": "Enjoy a peaceful hill station famous for viewpoints, greenery and its historic toy train.",
+    "price": 0,
+    "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800"
+  },
+
+  {
+    "id": 6,
+    "name": "Sinhagad Fort",
+    "location": "Pune, Maharashtra",
+    "category": "Historical Fort",
+    "description": "Experience Maratha history, beautiful mountain views and an exciting trekking adventure.",
+    "price": 0,
+    "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800"
+  }
+
+
+
+  
+]
