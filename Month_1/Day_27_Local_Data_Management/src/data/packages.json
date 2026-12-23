@@ -1,0 +1,53 @@
+
+[
+    {
+        "id": 101,
+        "name": "Goa Beach Holiday",
+        "destinationId": 1,
+        "destination": "Goa",
+        "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2",
+        "price": 12000,
+        "duration": "3 Days / 2 Nights",
+        "description": "Enjoy a relaxing beach holiday in Goa."
+    },
+    {
+        "id": 102,
+        "name": "Manali Adventure Trip",
+        "destinationId": 2,
+        "destination": "Manali",
+        "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23",
+        "price": 15000,
+        "duration": "4 Days / 3 Nights",
+        "description": "Enjoy mountain views and adventure activities."
+    },
+    {
+        "id": 103,
+        "name": "Kerala Nature Package",
+        "destinationId": 3,
+        "destination": "Kerala",
+        "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944",
+        "price": 18000,
+        "duration": "5 Days / 4 Nights",
+        "description": "Explore Kerala's backwaters and natural beauty."
+    },
+    {
+        "id": 104,
+        "name": "Jaipur Heritage Tour",
+        "destinationId": 4,
+        "destination": "Jaipur",
+        "image": "https://images.unsplash.com/photo-1599661046827-dacff0c0f09a",
+        "price": 10000,
+        "duration": "3 Days / 2 Nights",
+        "description": "Discover Jaipur's royal forts and palaces."
+    },
+    {
+        "id": 105,
+        "name": "Kashmir Holiday Package",
+        "destinationId": 5,
+        "destination": "Kashmir",
+        "image": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d",
+        "price": 22000,
+        "duration": "5 Days / 4 Nights",
+        "description": "Enjoy Kashmir's beautiful lakes and mountains."
+    }
+]

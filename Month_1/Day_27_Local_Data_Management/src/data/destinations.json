@@ -1,0 +1,63 @@
+
+[
+    {
+        "id": 1,
+        "name": "Goa",
+        "location": "India",
+        "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2",
+        "description": "Enjoy beautiful beaches, nightlife and water sports.",
+        "price": 12000,
+        "category": "Beach",
+        "duration": "3 Days / 2 Nights"
+    },
+    {
+        "id": 2,
+        "name": "Manali",
+        "location": "Himachal Pradesh, India",
+        "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23",
+        "description": "Explore snowy mountains and beautiful valleys.",
+        "price": 15000,
+        "category": "Mountain",
+        "duration": "4 Days / 3 Nights"
+    },
+    {
+        "id": 3,
+        "name": "Kerala",
+        "location": "India",
+        "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944",
+        "description": "Experience peaceful backwaters and green landscapes.",
+        "price": 18000,
+        "category": "Nature",
+        "duration": "5 Days / 4 Nights"
+    },
+    {
+        "id": 4,
+        "name": "Jaipur",
+        "location": "Rajasthan, India",
+        "image": "https://images.unsplash.com/photo-1599661046827-dacff0c0f09a",
+        "description": "Discover royal palaces, historic forts and markets.",
+        "price": 10000,
+        "category": "Heritage",
+        "duration": "3 Days / 2 Nights"
+    },
+    {
+        "id": 5,
+        "name": "Kashmir",
+        "location": "India",
+        "image": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d",
+        "description": "Discover beautiful lakes and breathtaking mountains.",
+        "price": 22000,
+        "category": "Mountain",
+        "duration": "5 Days / 4 Nights"
+    },
+    {
+        "id": 6,
+        "name": "Mumbai",
+        "location": "Maharashtra, India",
+        "image": "https://images.unsplash.com/photo-1570168007204-dfb528c6958f",
+        "description": "Explore the Gateway of India and Marine Drive.",
+        "price": 8000,
+        "category": "City",
+        "duration": "2 Days / 1 Night"
+    }
+]
