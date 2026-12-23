@@ -12,7 +12,7 @@ function App() {
     <div>
 
       <header className="header">
-        <h1>🌍 Travel Explorer</h1>
+        <h1>Travel Explorer</h1>
         <p>Discover beautiful destinations around the Maharashtra</p>
       </header>
 

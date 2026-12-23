@@ -1,0 +1,38 @@
+.home-container {
+  padding: 30px;
+}
+
+.hero-section {
+  text-align: center;
+  padding: 50px 20px;
+  background: #e8f4ff;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.explore-section {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 25px 0;
+}
+
+.destination-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.no-results {
+  text-align: center;
+  padding: 40px;
+}
+
+button {
+  cursor: pointer;
+}

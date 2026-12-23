@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Vasota Fort",
+    "location": "Satara Maharashtra",
+    "category": "Historical",
+    "description": "Explore the historic Vasota Fort surrounded by beautiful nature.",
+    "price": 2000,
+    "image": "/images/vasota.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Lohagad Fort",
+    "location": "Lonavala Maharashtra",
+    "category": "Historical",
+    "description": "Discover the historic Lohagad Fort and its scenic views.",
+    "price": 1500,
+    "image": "/images/lohagad.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Ganpatipule",
+    "location": "Ratnagiri Maharashtra",
+    "category": "Beach",
+    "description": "Enjoy the beautiful beach and peaceful atmosphere.",
+    "price": 3000,
+    "image": "/images/ganpatipule.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Mahabaleshwar",
+    "location": "Satara Maharashtra",
+    "category": "Hill Station",
+    "description": "Explore beautiful mountains and strawberry farms.",
+    "price": 4000,
+    "image": "/images/mahabaleshwar.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Matheran",
+    "location": "Raigad Maharashtra",
+    "category": "Hill Station",
+    "description": "Experience a peaceful hill station surrounded by greenery.",
+    "price": 2500,
+    "image": "/images/matheran.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Sinhagad Fort",
+    "location": "Pune Maharashtra",
+    "category": "Historical",
+    "description": "Visit the famous historical Sinhagad Fort.",
+    "price": 1000,
+    "image": "/images/sinhagad.jpg"
+  }
+]

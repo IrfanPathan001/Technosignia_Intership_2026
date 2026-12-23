@@ -61,5 +61,19 @@
       "Sinhagad Fort Visit",
       "Mountain Views"
     ]
+
+  },
+
+  {
+    "id":7,
+    "name":"Dharshiv",
+    "Duration":"2 days",
+    "price": 500,
+    "features":[
+        "Hatadevi famous temple",
+        "Sweets and more"
+    ]
   }
+
+
 ]
