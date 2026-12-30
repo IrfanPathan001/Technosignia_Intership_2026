@@ -1,0 +1,121 @@
+
+
+/* Packages Page */
+.packages-page {
+  min-height: 70vh;
+  padding: 60px 0;
+  background-color: #f8fafc;
+}
+
+/* Page Heading */
+.packages-title {
+  text-align: center;
+  font-size: 34px;
+  color: #0f172a;
+  margin-bottom: 12px;
+}
+
+.packages-description {
+  text-align: center;
+  color: #64748b;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+/* Packages Grid */
+.packages-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+/* Package Card */
+.package-card {
+  background-color: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.package-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(15, 23, 42, 0.12);
+}
+
+/* Package Image */
+.package-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Package Content */
+.package-content {
+  padding: 22px;
+}
+
+.package-content h3 {
+  color: #0f172a;
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.package-content p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+/* Package Price */
+.package-price {
+  color: #2563eb;
+  font-size: 23px;
+  font-weight: 700;
+  margin: 15px 0;
+}
+
+/* Package Button */
+.package-card .btn {
+  width: 100%;
+  text-align: center;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.package-card .btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .packages-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .packages-page {
+    padding: 40px 0;
+  }
+
+  .packages-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .packages-title {
+    font-size: 27px;
+  }
+
+  .package-card img {
+    height: 200px;
+  }
+}

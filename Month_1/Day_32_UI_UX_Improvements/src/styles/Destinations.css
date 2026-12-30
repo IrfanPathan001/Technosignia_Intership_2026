@@ -1,0 +1,129 @@
+
+
+/* Destinations Page */
+.destinations-page {
+  min-height: 70vh;
+  padding: 60px 0;
+  background-color: #f8fafc;
+}
+
+/* Page Heading */
+.destinations-title {
+  text-align: center;
+  font-size: 34px;
+  color: #0f172a;
+  margin-bottom: 12px;
+}
+
+.destinations-description {
+  text-align: center;
+  color: #64748b;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+/* Destination Grid */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+/* Destination Card */
+.destination-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.destination-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(15, 23, 42, 0.12);
+}
+
+/* Destination Image */
+.destination-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+/* Card Content */
+.card-content {
+  padding: 22px;
+}
+
+.card-content h3 {
+  color: #0f172a;
+  font-size: 21px;
+  margin-bottom: 8px;
+}
+
+.card-content p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.card-content h4 {
+  color: #2563eb;
+  font-size: 22px;
+  margin: 15px 0;
+}
+
+/* Explore Button */
+.destination-card .btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.destination-card .btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* Keyboard Focus */
+.destination-card button:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 3px;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .destinations-page {
+    padding: 40px 0;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .destinations-title {
+    font-size: 27px;
+  }
+
+  .destination-card img {
+    height: 210px;
+  }
+
+  .card-content {
+    padding: 18px;
+  }
+}
